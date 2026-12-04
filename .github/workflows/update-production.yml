@@ -1,4 +1,4 @@
-name: Update Production
+name: 'Update Production'
 
 on:
   workflow_dispatch:
